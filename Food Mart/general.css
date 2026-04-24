@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Roboto, Arial;
+    padding-top:100px;
+}
+
+.add-to-cart-button {
+    width: 220px;
+    height: 40px;
+    background-color: #FFFFFF;
+    border: 1px solid #2ECC71;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 560;
+    color: #2ECC71;
+    transition: 0.15s;
+    cursor: pointer;
+}
+
+.add-to-cart-button:hover {
+    background-color: #2ECC71;
+    color: black;
+    border-color: #FFFFFF;
+}
+
+.add-to-cart-button:active {
+    background-color: #FFFFFF;
+    color: #2ECC71;
+    border-color: #2ECC71;
+}
+
+.drop-down {
+    border: 1px solid #2ECC71;
+    color: #2ECC71;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    height: 37px;
+    width: 63px;
+    padding: 2px;
+    margin-right: 5px;
+    transition: 0.15s;
+}
+
+.drop-down:hover {
+    background-color: #2ECC71;
+    color: black;
+    border: #FFFFFF;
+}
+
+@media (min-width: 500px) and (max-width: 1200px) {
+    .drop-down {
+        width: 53px;
+        padding: 0;
+        height: 30px;
+    }
+
+    .add-to-cart-button {
+        width: 200px;
+        height: 33px;
+    }
+}
+
+html {
+    scroll-behavior: smooth; /* When clicked the navigation link the page will scroll smooth */
+}

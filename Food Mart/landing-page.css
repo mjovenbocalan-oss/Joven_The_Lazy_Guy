@@ -1,0 +1,45 @@
+/* Main */
+.main { 
+    background-color: #F5F5F5;
+    /* minimun width of 400 for mobile - if screen is less than 400px box will no shrink more than 400px if screen is greater than 400px box will grow bigger*/
+    min-width: 560px;
+    padding: 20px;
+    flex-wrap: wrap;
+    z-index: 100;
+}
+
+.vegestables {
+    min-height: 300px;
+    padding: 20px;
+}
+
+.meat {
+    min-height: 300px;
+    padding: 20px;
+}
+
+.sea-foods {
+    min-height: 300px;
+    padding: 20px;
+}
+
+/* Footer */
+.footer {
+    background-color: rgb(139, 139, 139);;
+    color: rgb(226, 226, 226);
+    min-height: 100px;
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer a {
+    text-decoration: none;
+    color: rgb(226, 226, 226);
+}
+
